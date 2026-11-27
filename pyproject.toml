@@ -1,0 +1,20 @@
+[project]
+name = "zuoya-py"
+version = "0.1.0"
+description = "Python version of the GMK87 Node API"
+readme = "README.md"
+authors = [
+    { name = "icedwater", email = "icedwater@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pillow>=13.0.0",
+    "pyusb>=1.3.1",
+]
+
+[project.scripts]
+zuoya-py = "zuoya_py:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
